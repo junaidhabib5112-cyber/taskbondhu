@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskBondhu - Earn Online</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#172033}
+header{background:#075e46;color:white;padding:20px}
+header h2{margin:0}
+nav{margin-top:15px}
+nav a{color:white;margin-right:15px;text-decoration:none}
+.hero{text-align:center;padding:45px 15px;background:#e3f5ed}
+.hero h1{color:#075e46}
+button{background:#087b55;color:white;border:0;padding:12px 20px;border-radius:7px;cursor:pointer}
+.container{max-width:850px;margin:25px auto;padding:15px}
+.card{background:white;padding:20px;border-radius:12px;margin:15px 0;box-shadow:0 2px 10px #ddd}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
+footer{text-align:center;padding:25px;background:#075e46;color:white}
+</style>
+</head>
+<body>
+
+<header>
+<h2>TaskBondhu</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#tasks">Tasks</a>
+<a href="#account">Account</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Welcome to TaskBondhu</h1>
+<p>Complete Small Tasks and Earn Money Online.</p>
+<button onclick="document.getElementById('account').scrollIntoView()">Get Started</button>
+</section>
+
+<div class="container">
+
+<div class="card" id="account">
+<h2>Create Your Account</h2>
+<input type="email" placeholder="Enter your email">
+<input type="password" placeholder="Enter password">
+<button onclick="alert('Registration will be connected soon!')">Register</button>
+<button onclick="alert('Login will be connected soon!')">Login</button>
+</div>
+
+<div class="card" id="tasks">
+<h2>Available Tasks</h2>
+<p>Tasks will appear here after admin approval.</p>
+</div>
+
+<div class="card">
+<h2>My Balance</h2>
+<h3>৳ 0.00</h3>
+<p>Your earnings will appear here.</p>
+</div>
+
+<div class="card">
+<h2>Withdraw Money</h2>
+<p>Payment methods: bKash, Nagad and USDT TRC20.</p>
+<p>All withdrawals require manual admin approval.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 TaskBondhu. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
