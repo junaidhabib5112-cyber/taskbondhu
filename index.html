@@ -3,73 +3,185 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TaskBondhu - Earn Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaskBondhu - Earn</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#172033}
-header{background:#075e46;color:white;padding:20px}
-header h2{margin:0}
-nav{margin-top:15px}
-nav a{color:white;margin-right:15px;text-decoration:none}
-.hero{text-align:center;padding:45px 15px;background:#e3f5ed}
-.hero h1{color:#075e46}
-button{background:#087b55;color:white;border:0;padding:12px 20px;border-radius:7px;cursor:pointer}
-.container{max-width:850px;margin:25px auto;padding:15px}
-.card{background:white;padding:20px;border-radius:12px;margin:15px 0;box-shadow:0 2px 10px #ddd}
-input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
-footer{text-align:center;padding:25px;background:#075e46;color:white}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:linear-gradient(160deg,#2765e9,#171b91);
+ color:#17213b;padding-bottom:100px
+}
+header{
+ background:white;margin:18px 15px;padding:16px;
+ border-radius:40px;display:flex;
+ justify-content:space-between;align-items:center;
+ color:#2054bd;font-size:20px;font-weight:bold;
+ box-shadow:0 4px 12px #152c8955
+}
+.circle{
+ background:#2466e8;color:white;border-radius:50%;
+ width:43px;height:43px;display:grid;
+ place-items:center;font-size:23px
+}
+.notice{
+ margin:15px;padding:15px;border-radius:35px;
+ background:#ffffff25;color:white;text-align:center;
+ border:1px solid #ffffff55
+}
+.banner{
+ margin:15px;background:linear-gradient(120deg,#00bd72,#b5f54c);
+ padding:25px 18px;border-radius:22px;
+ color:#073b28;text-align:center;
+ box-shadow:0 5px 12px #1114
+}
+.banner h2{font-size:26px;margin:5px}
+.banner p{font-weight:bold}
+.balance{
+ background:white;margin:15px;padding:22px;
+ border-radius:25px;text-align:center;
+ color:#174cba
+}
+.balance h1{font-size:34px;margin:12px}
+.actions{display:flex;gap:12px;margin:15px}
+.actions button{
+ flex:1;padding:17px 5px;border:0;
+ border-radius:35px;font-size:16px;font-weight:bold;
+ cursor:pointer
+}
+.deposit{background:#16c45d;color:white}
+.withdraw{background:#ffca24;color:#292000}
+.section-title{
+ color:white;text-align:center;font-size:22px;
+ margin:28px 15px 15px
+}
+.services{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;margin:15px
+}
+.service{
+ background:white;border-radius:20px;
+ padding:20px 8px;text-align:center;
+ min-height:155px;box-shadow:0 3px 12px #1113
+}
+.service .emoji{font-size:42px}
+.service h3{margin:12px 0 5px;color:#173c9a}
+.service p{margin:5px;color:#777;font-size:13px}
+.service button{
+ background:#2467e9;color:white;border:0;
+ padding:10px 17px;border-radius:20px;
+ margin-top:8px;font-weight:bold
+}
+.bottom{
+ position:fixed;bottom:0;left:0;right:0;
+ background:#ffffffed;display:flex;
+ justify-content:space-around;align-items:center;
+ padding:10px 3px 12px;
+ border-radius:20px 20px 0 0;
+ box-shadow:0 -3px 15px #1114;z-index:5
+}
+.bottom a{
+ text-decoration:none;color:#234d9c;
+ text-align:center;font-size:12px;font-weight:bold
+}
+.bottom span{display:block;font-size:24px;margin-bottom:5px}
+footer{text-align:center;color:white;padding:20px}
+button{cursor:pointer}
+@media(min-width:650px){
+ .container{max-width:650px;margin:auto}
+ .services{grid-template-columns:repeat(3,1fr)}
+}
 </style>
 </head>
 <body>
 
 <header>
-<h2>TaskBondhu</h2>
-<nav>
-<a href="#home">Home</a>
-<a href="#tasks">Tasks</a>
-<a href="#account">Account</a>
-</nav>
+ <div class="circle">☰</div>
+ <span>TaskBondhu</span>
+ <div class="circle">♧</div>
 </header>
 
-<section class="hero" id="home">
-<h1>Welcome to TaskBondhu</h1>
-<p>Complete Small Tasks and Earn Money Online.</p>
-<button onclick="document.getElementById('account').scrollIntoView()">Get Started</button>
-</section>
+<div class="notice">
+ 📢 TaskBondhu-তে স্বাগতম! কাজ করুন, রিওয়ার্ড অর্জন করুন।
+</div>
 
 <div class="container">
+ <section class="banner">
+  <h2>🎁 Complete Tasks</h2>
+  <h2>Earn Rewards!</h2>
+  <p>ছোট ছোট কাজ করে অনলাইনে আয় করুন</p>
+  <p>✅ Easy Task &nbsp; ⚡ Quick Work</p>
+ </section>
 
-<div class="card" id="account">
-<h2>Create Your Account</h2>
-<input type="email" placeholder="Enter your email">
-<input type="password" placeholder="Enter password">
-<button onclick="alert('Registration will be connected soon!')">Register</button>
-<button onclick="alert('Login will be connected soon!')">Login</button>
-</div>
+ <section class="balance" id="wallet">
+  <h3>💰 আপনার ব্যালেন্স</h3>
+  <h1>৳ 0.00</h1>
+  <p>আপনার মোট উপার্জন</p>
+ </section>
 
-<div class="card" id="tasks">
-<h2>Available Tasks</h2>
-<p>Tasks will appear here after admin approval.</p>
-</div>
+ <div class="actions">
+  <button class="deposit" onclick="alert('Deposit সুবিধা পরবর্তী ধাপে চালু হবে')">↓ Deposit</button>
+  <button class="withdraw" onclick="alert('Withdraw সুবিধা পরবর্তী ধাপে চালু হবে')">↑ Withdraw</button>
+ </div>
 
-<div class="card">
-<h2>My Balance</h2>
-<h3>৳ 0.00</h3>
-<p>Your earnings will appear here.</p>
-</div>
+ <h2 class="section-title" id="tasks">আমাদের সার্ভিস সমূহ</h2>
 
-<div class="card">
-<h2>Withdraw Money</h2>
-<p>Payment methods: bKash, Nagad and USDT TRC20.</p>
-<p>All withdrawals require manual admin approval.</p>
-</div>
+ <div class="services">
+  <div class="service">
+   <div class="emoji">💼</div>
+   <h3>Micro Job</h3>
+   <p>Work & Earn</p>
+   <button onclick="alert('Micro Job পরবর্তী ধাপে চালু হবে')">Start</button>
+  </div>
 
+  <div class="service">
+   <div class="emoji">⌨️</div>
+   <h3>Typing Job</h3>
+   <p>Type & Earn</p>
+   <button onclick="alert('Typing Job পরবর্তী ধাপে চালু হবে')">Start</button>
+  </div>
+
+  <div class="service">
+   <div class="emoji">🎡</div>
+   <h3>Lucky Spin</h3>
+   <p>Spin & Win</p>
+   <button onclick="alert('Lucky Spin পরবর্তী ধাপে চালু হবে')">Play</button>
+  </div>
+
+  <div class="service">
+   <div class="emoji">👥</div>
+   <h3>Refer & Earn</h3>
+   <p>Invite Friends</p>
+   <button onclick="alert('Refer System পরবর্তী ধাপে চালু হবে')">Invite</button>
+  </div>
+
+  <div class="service">
+   <div class="emoji">🏆</div>
+   <h3>Leaderboard</h3>
+   <p>Top Earners</p>
+   <button onclick="alert('Leaderboard পরবর্তী ধাপে চালু হবে')">View</button>
+  </div>
+
+  <div class="service">
+   <div class="emoji">💳</div>
+   <h3>My Wallet</h3>
+   <p>Manage Balance</p>
+   <button onclick="document.getElementById('wallet').scrollIntoView()">Open</button>
+  </div>
+ </div>
 </div>
 
 <footer>
-<p>© 2026 TaskBondhu. All Rights Reserved.</p>
+ © 2026 TaskBondhu. All Rights Reserved.
 </footer>
+
+<nav class="bottom">
+ <a href="#tasks"><span>🏆</span>Leaderboard</a>
+ <a href="#tasks"><span>👥</span>Refer</a>
+ <a href="#home"><span>🏠</span>Home</a>
+ <a href="#wallet"><span>💳</span>Wallet</a>
+ <a href="#tasks"><span>☰</span>More</a>
+</nav>
 
 </body>
 </html>
