@@ -183,5 +183,26 @@ button{cursor:pointer}
  <a href="#tasks"><span>☰</span>More</a>
 </nav>
 
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyBf4LehQxmRr6C85HlKIhWwmRzxDtKc6aE",
+  authDomain: "taskbondhu-707ea.firebaseapp.com",
+  projectId: "taskbondhu-707ea",
+  storageBucket: "taskbondhu-707ea.firebasestorage.app",
+  messagingSenderId: "495263227689",
+  appId: "1:495263227689:web:4c9c52ad735a1c63e56138",
+  measurementId: "G-9QBQP57S8Q"
+};
+
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+const db = firebase.firestore();
+</script>
+
 </body>
 </html>
