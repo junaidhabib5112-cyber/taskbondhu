@@ -101,6 +101,27 @@ button{cursor:pointer}
  <div class="circle">♧</div>
 </header>
 
+<!-- Login & Registration -->
+<section id="authBox" style="background:white;margin:15px;padding:20px;border-radius:20px;text-align:center;">
+  <h2 style="color:#2054bd">TaskBondhu Account</h2>
+
+  <input id="email" type="email" placeholder="আপনার Email"
+    style="width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:10px;">
+
+  <input id="password" type="password" placeholder="Password"
+    style="width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:10px;">
+
+  <button onclick="registerUser()" style="background:#16a05d;color:white;padding:12px 20px;border:0;border-radius:10px;">
+    Register
+  </button>
+
+  <button onclick="loginUser()" style="background:#2467e9;color:white;padding:12px 20px;border:0;border-radius:10px;">
+    Login
+  </button>
+
+  <p id="authMessage"></p>
+</section>
+
 <div class="notice">
  📢 TaskBondhu-তে স্বাগতম! কাজ করুন, রিওয়ার্ড অর্জন করুন।
 </div>
@@ -202,6 +223,38 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
+
+// User Registration
+function registerUser() {
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  auth.createUserWithEmailAndPassword(email, password)
+    .then((userCredential) => {
+      document.getElementById("authMessage").innerText =
+        "অ্যাকাউন্ট সফলভাবে তৈরি হয়েছে!";
+    })
+    .catch((error) => {
+      document.getElementById("authMessage").innerText =
+        error.message;
+    });
+}
+
+// User Login
+function loginUser() {
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  auth.signInWithEmailAndPassword(email, password)
+    .then((userCredential) => {
+      document.getElementById("authMessage").innerText =
+        "লগইন সফল হয়েছে!";
+    })
+    .catch((error) => {
+      document.getElementById("authMessage").innerText =
+        error.message;
+    });
+}
 </script>
 
 </body>
